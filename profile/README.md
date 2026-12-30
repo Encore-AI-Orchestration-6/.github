@@ -26,7 +26,7 @@ class AIOCamp:
 
 | Chapter | Repository |
 | --- | --- |
-| Python 백엔드 개발 및 Vibe Coding | [Python 기초](https://github.com/Encore-AI-Orchestration-6/01_python_backend) |
+| Python 백엔드 개발 및 Vibe Coding | [Python 백엔드](https://github.com/Encore-AI-Orchestration-6/01_python_backend) |
 | DB 연동 및 세션 관리 | 준비 중 |
 | AI 인터페이스 및 UX 설계 | 준비 중 |
 
