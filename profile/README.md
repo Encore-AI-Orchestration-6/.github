@@ -17,7 +17,7 @@ class AIOCamp:
 
 | 구분 | 바로가기 |
 | --- | --- |
-| 📚 수업 교안 | Notion에서 초대받은 AIO 6기 페이지를 열어 주세요. |
+| 📚 수업 교안 | Notion에서 초대받은 AIO 6기 페이지 |
 | 💻 실습 코드 | [GitHub 실습 저장소 목록](https://github.com/orgs/Encore-AI-Orchestration-6/repositories) |
 
 ## 🔍 Lecture Sources
